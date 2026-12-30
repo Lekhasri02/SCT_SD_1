@@ -27,6 +27,18 @@ A Java game where the user guesses a randomly generated number between 1 and 100
 
 **Source File:** `NumberGuessingGame.java`
 
+## Task 3: Sudoku Solver
+
+A Java-based Sudoku Solver that automatically solves a 9×9 Sudoku puzzle using the Backtracking algorithm.
+
+### Features
+- Solves Sudoku puzzles automatically.
+- Checks whether a number can be placed safely.
+- Uses backtracking to find the correct solution.
+- Displays the solved Sudoku grid.
+
+**Source File:** `SudokuSolver.java`
+
 ## Technologies Used
 - Java
 - Eclipse IDE
